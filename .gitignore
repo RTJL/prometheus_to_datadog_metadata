@@ -1,0 +1,35 @@
+# Python
+# Compiled Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Distribution / build
+dist/
+build/
+*.egg
+*.whl
+
+# Editor / IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Jupyter Notebook files
+.ipynb_checkpoints/
+
+# macOS specific files
+.DS_Store
+.Trashes
+._*
+.Spotlight-V100
+.TemporaryItems
